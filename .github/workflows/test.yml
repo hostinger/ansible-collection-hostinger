@@ -9,7 +9,7 @@ on:
 jobs:
   test:
     name: ${{ matrix.test }} (ansible-core ${{ matrix.ansible }})
-    runs-on: ubuntu-latest
+    runs-on: fireactions-c2-m4
     continue-on-error: ${{ matrix.ansible == 'devel' }}
     strategy:
       fail-fast: false
